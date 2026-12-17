@@ -62,10 +62,10 @@ The website predicts whether the uploaded document is:
 
 - Authentic
 - Forged
+- 
 ## Live Demo
 
-Coming Soon
-
+[Click here to use Document Forgery Detection](https://document-forgery-detection-hs81.onrender.com)
 Conclusion
 
 This project provides an AI-based approach to document forgery detection. It helps users identify potentially manipulated documents through an easy-to-use web application.
