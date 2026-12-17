@@ -1,0 +1,11 @@
+image_path,label
+dataset/authentic/doc1.jpg,authentic
+dataset/authentic/doc2.jpg,authentic
+dataset/authentic/doc3.jpg,authentic
+dataset/authentic/doc4.jpg,authentic
+dataset/authentic/doc5.jpg,authentic
+dataset/forged/doc1.jpg,forged
+dataset/forged/doc2.jpg,forged
+dataset/forged/doc3.jpg,forged
+dataset/forged/doc4.jpg,forged
+dataset/forged/doc5.jpg,forged

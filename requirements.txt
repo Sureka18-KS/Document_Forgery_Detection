@@ -1,0 +1,7 @@
+flask
+pillow
+numpy
+pandas
+scikit-learn
+joblib
+ultralytics
